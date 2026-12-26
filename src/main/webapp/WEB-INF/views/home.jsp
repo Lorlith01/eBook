@@ -1,2 +1,2 @@
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
-<h1>Hello Spring MVC + Jenkins + CICD + !!!!!</h1>
+<h1>Hello Hibernate + Spring MVC + Jenkins + CICD + !!!!!</h1>
